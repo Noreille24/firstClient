@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="820" height="420" rx="16" fill="#fff7fb"/>
+<g font-family="Arial" text-anchor="middle">
+<rect x="35" y="45" width="220" height="115" rx="12" fill="#f6c7dc" stroke="#b84f7d" stroke-width="3"/>
+<text x="145" y="95" font-size="25" font-weight="bold" fill="#7d3456">CPU</text><text x="145" y="125" font-size="16" fill="#7d3456">Processes data</text>
+<rect x="300" y="45" width="220" height="115" rx="12" fill="#f6c7dc" stroke="#b84f7d" stroke-width="3"/>
+<text x="410" y="95" font-size="25" font-weight="bold" fill="#7d3456">RAM</text><text x="410" y="125" font-size="16" fill="#7d3456">Temporary memory</text>
+<rect x="565" y="45" width="220" height="115" rx="12" fill="#f6c7dc" stroke="#b84f7d" stroke-width="3"/>
+<text x="675" y="95" font-size="25" font-weight="bold" fill="#7d3456">Storage</text><text x="675" y="125" font-size="16" fill="#7d3456">Keeps files and data</text>
+<rect x="35" y="220" width="350" height="115" rx="12" fill="#fde5ef" stroke="#b84f7d" stroke-width="3"/>
+<text x="210" y="265" font-size="23" font-weight="bold" fill="#7d3456">Input Devices</text><text x="210" y="300" font-size="17" fill="#7d3456">Keyboard • Mouse • Camera</text>
+<rect x="435" y="220" width="350" height="115" rx="12" fill="#fde5ef" stroke="#b84f7d" stroke-width="3"/>
+<text x="610" y="265" font-size="23" font-weight="bold" fill="#7d3456">Output Devices</text><text x="610" y="300" font-size="17" fill="#7d3456">Monitor • Speakers • Printer</text>
+<rect x="220" y="365" width="380" height="42" rx="10" fill="#e99abc"/>
+<text x="410" y="393" font-size="19" font-weight="bold" fill="#ffffff">Operating System manages resources</text>
+</g></svg>

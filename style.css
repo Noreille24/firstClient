@@ -1,0 +1,119 @@
+/* Basic shared style for all four pages */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7fb;
+    color: #333333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header and website title */
+header {
+    background-color: #f6c7dc;
+    color: #5b2942;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation menu */
+nav {
+    background-color: #e99abc;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #d978a0;
+}
+
+/* Main page content */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+section {
+    background-color: #ffffff;
+    border: 1px solid #f1d5e1;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: #b84f7d;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #e5b8cc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f9dce8;
+}
+
+input, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #d9a8bd;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #d978a0;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    background-color: #f6c7dc;
+    color: #5b2942;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Adjust the navigation and page spacing for small screens */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+    }
+
+    main {
+        margin: 10px;
+        padding: 5px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
